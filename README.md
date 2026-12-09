@@ -24,8 +24,6 @@ Exploring Artificial Intelligence, Natural Language Processing, and reliable Sma
 ![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=flat)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat)
 
-## 🌱 Currently Working On
-Researching behaviour- and confidence-aware hallucination analysis and adaptive mitigation in Small Language Models for STEM Education.
 
 ## 🤝 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/simi-gracia-sunil-christopher-47362720a/)
@@ -42,13 +40,6 @@ Researching behaviour- and confidence-aware hallucination analysis and adaptive 
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=imisgsc&bg_color=0d1117&color=ffffff&line=00ff00&point=ffffff&area=true&hide_border=true)
 
-## 🏆 GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=imisgsc&theme=radical&no-frame=true&margin-w=15)
-
-## 💡 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imisgsc&layout=compact&theme=radical)
 
 ---
 ⭐ *Researching, learning, building, and sharing knowledge.*
